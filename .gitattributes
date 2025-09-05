@@ -1,0 +1,7 @@
+# Set default behavior
+* text=auto
+
+# Define consistent line endings for specific file types
+*.md text eol=lf
+*.json text eol=lf
+*.sh text eol=lf

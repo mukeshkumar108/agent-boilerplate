@@ -1,0 +1,19 @@
+# Gitignore
+# Add any files here that should not be tracked by Git
+
+# Logs
+logs
+*.log
+
+# Dependency directories
+node_modules/
+/dist/
+/build/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local environment files
+.env
+.env.local
